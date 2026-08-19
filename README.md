@@ -37,6 +37,7 @@ font-weight:bold;
 - 🌱 Passionate About Technology
 - 🤖 Interested in Artificial Intelligence
 - 🔐 Learning Cyber Security
+- Mobile App developer Flutter
 - 🌐 Web Development Enthusiast
 - 📚 Love Understanding Concepts Deeply
 - ⚡ Always Curious About How Things Work
