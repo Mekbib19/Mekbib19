@@ -41,6 +41,7 @@ font-weight:bold;
 - 🌐 Web Development Enthusiast
 - 📚 Love Understanding Concepts Deeply
 - ⚡ Always Curious About How Things Work
+- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-six-gamma-qxyxtfoupu.vercel.app/)
 
 </div>
 
