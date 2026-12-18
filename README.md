@@ -1,13 +1,3 @@
-<div align="center">
-
-# 👋 Hello, I'm Mekbib Tariku
-
-<h3>💻 IT Student | Linux User | Future Software Engineer</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Learning+Something+New+Everyday;Ubuntu+Linux+User;Future+Full+Stack+Developer;AI+Enthusiast;Never+Stop+Building!" />
-
-</div>
-
 <style>
 
 .box{
@@ -24,6 +14,17 @@ font-weight:bold;
 }
 
 </style>
+<div align="center">
+
+# 👋 Hello, I'm Mekbib Tariku
+
+<h3>💻 IT Student | Linux User | Future Software Engineer</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Learning+Something+New+Everyday;Ubuntu+Linux+User;Future+Full+Stack+Developer;AI+Enthusiast;Never+Stop+Building!" />
+
+</div>
+
+
 
 <div align="left" style="background:#0d1117; border:2px solid #00ffff; padding:20px; border-radius:15px;">
 
