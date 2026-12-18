@@ -25,7 +25,7 @@ font-weight:bold;
 
 </style>
 
-<div class="box">
+<div align="left" style="background:#0d1117; border:2px solid #00ffff; padding:20px; border-radius:15px;">
 
 ## 🚀 About Me
 
@@ -35,15 +35,13 @@ font-weight:bold;
 - 🌱 Passionate About Technology
 - 🤖 Interested in Artificial Intelligence
 - 🔐 Learning Cyber Security
-- Mobile App developer Flutter
+- 📱 Mobile App Developer (Flutter)
 - 🌐 Web Development Enthusiast
 - 📚 Love Understanding Concepts Deeply
 - ⚡ Always Curious About How Things Work
 - 🌐 Portfolio: [Visit My Portfolio](https://portfolio-six-gamma-qxyxtfoupu.vercel.app/)
 
 </div>
-
----
 
 # 🛠 Languages & Tools
 
